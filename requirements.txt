@@ -1,0 +1,4 @@
+# File: requirements.txt
+streamlit>=1.28.0
+nltk>=3.8.1
+requests>=2.31.0
